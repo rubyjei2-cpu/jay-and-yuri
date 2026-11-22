@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JnY — 야구 응원 굿즈 &amp; 스페셜 기프트 스토어</title>
+  <meta
+    name="description"
+    content="구장의 뜨거운 열기를 일상 속 설렘으로, JnY. 응원단장 Jay와 장난꾸러기 친구 Yuri가 전하는 야구 응원 용품 &amp; 스페셜 기프트 스토어."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    as="style"
+    crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- ======================== 1. 상단 네비게이션 바 ======================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="JnY 홈으로 이동">
+        <img src="logo/JNY%20LOGO.png" alt="JnY 공식 로고" class="brand-logo-img" />
+        <span class="brand-text" aria-hidden="true">JnY</span>
+      </a>
+
+      <!-- 순수 CSS 모바일 메뉴 토글 -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="메뉴 열기" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <ul class="nav-list">
+          <li><a href="#signature-goods" class="nav-link">굿즈 컬렉션</a></li>
+          <li><a href="#brand-story" class="nav-link">브랜드 소개</a></li>
+          <li><a href="#baseball-story" class="nav-link">야구 스토리</a></li>
+          <li>
+            <a
+              href="https://smartstore.naver.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-nav-cta"
+            >
+              스마트스토어 바로가기
+              <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== 2. 메인 히어로 섹션 ======================== -->
+    <section class="hero">
+      <div class="hero-bg-decor" aria-hidden="true">
+        <svg class="hero-seam-left" viewBox="0 0 220 420" fill="none">
+          <path d="M20 10C140 95 140 325 20 410" stroke="#E63946" stroke-width="2" stroke-dasharray="8 8" opacity="0.22" />
+        </svg>
+        <svg class="hero-seam-right" viewBox="0 0 240 240" fill="none">
+          <circle cx="120" cy="120" r="108" stroke="#2A9D8F" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.22" />
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span class="badge-en">BASEBALL CHEERING &amp; GIFT SHOP</span>
+          </div>
+
+          <h1 class="hero-title">
+            구장의 뜨거운 열기를<br />
+            일상 속 설렘으로, <span class="brand-highlight">JnY</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            응원단장 <strong>Jay(제이)</strong>와 장난꾸러기 친구 <strong>Yuri(유리)</strong>가 전하는
+            야구 응원 용품 &amp; 스페셜 기프트 스토어
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://smartstore.naver.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              스마트스토어 구경하기
+              <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#signature-goods" class="btn btn-outline btn-lg">
+              굿즈 컬렉션 보기
+            </a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="JnY 브랜드 특징">
+            <li>
+              <span class="highlight-icon highlight-navy" aria-hidden="true">⚾</span>
+              <span>직관 필수 응원 굿즈</span>
+            </li>
+            <li>
+              <span class="highlight-icon highlight-red" aria-hidden="true">🎁</span>
+              <span>감각적인 야구 팬 선물</span>
+            </li>
+            <li>
+              <span class="highlight-icon highlight-green" aria-hidden="true">✓</span>
+              <span>네이버 스마트스토어 공식 판매</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 히어로 비주얼: 스타디움 아치 + 기프트 박스 컨셉 스테이지 -->
+        <div class="hero-visual">
+          <div class="stage-card">
+            <div class="stage-ribbon" aria-hidden="true">
+              <span class="ribbon-tag">SPECIAL GIFT EDITION</span>
+            </div>
+
+            <div class="stage-field-arc" aria-hidden="true"></div>
+
+            <div class="stage-mascots">
+              <figure class="mascot-figure mascot-jay">
+                <img
+                  src="item/%EB%84%A4%EC%9D%B4%EB%B9%84%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%98%20%EC%95%84%EC%9D%B4%EB%B3%B4%EB%A6%AC%20%EA%B3%B0-1.png"
+                  alt="네이비 야구 유니폼을 입은 응원단장 Jay 마스코트"
+                />
+                <figcaption class="mascot-pill pill-navy">Jay · 응원단장</figcaption>
+              </figure>
+
+              <figure class="mascot-figure mascot-yuri">
+                <img
+                  src="item/%EB%B2%84%EA%B1%B4%EB%94%94%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%84%20%EC%9E%85%EC%9D%80%20%EC%B9%B4%EB%9D%BC%EB%A9%9C%20%EA%B3%B0-2.png"
+                  alt="버건디 야구 유니폼을 입은 분위기 메이커 Yuri 마스코트"
+                />
+                <figcaption class="mascot-pill pill-red">Yuri · 분위기 메이커</figcaption>
+              </figure>
+            </div>
+
+            <div class="stage-footer-bar">
+              <div class="stage-meta">
+                <span class="meta-label">OFFICIAL MASCOT DUO</span>
+                <span class="meta-title">Jay &amp; Yuri Baseball Gift Club</span>
+              </div>
+              <span class="stage-ball-badge" aria-hidden="true">
+                <svg viewBox="0 0 36 36" fill="none">
+                  <circle cx="18" cy="18" r="16" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="2" />
+                  <path d="M9.5 7.5C13.5 13 13.5 23 9.5 28.5" stroke="#E63946" stroke-width="2" stroke-linecap="round" stroke-dasharray="2.5 3" />
+                  <path d="M26.5 7.5C22.5 13 22.5 23 26.5 28.5" stroke="#E63946" stroke-width="2" stroke-linecap="round" stroke-dasharray="2.5 3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 3. 대표 굿즈 섹션 (상품 판매) ======================== -->
+    <section id="signature-goods" class="section signature-goods">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker kicker-red">SIGNATURE COLLECTION</span>
+          <h2 class="section-title">JnY 베스트 &amp; 기프트 컬렉션</h2>
+          <p class="section-desc">
+            직관의 설렘을 더해 줄 응원 아이템부터 마음을 전하는 기념일 선물까지,
+            JnY의 대표 굿즈를 만나보세요.
+          </p>
+        </div>
+
+        <div class="goods-grid">
+          <!-- 상품 1 -->
+          <article class="product-card">
+            <a
+              href="https://smartstore.naver.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="product-thumb thumb-keychain"
+              aria-label="Jay & Yuri 야구 키체인 스마트스토어에서 보기"
+            >
+              <span class="thumb-badge badge-green">응원용</span>
+              <!-- 추후 실제 상품 사진으로 교체할 경우 아래 SVG 대신 <img src="이미지경로" alt="Jay & Yuri 야구 키체인" />를 넣어 주세요. -->
+              <svg class="placeholder-svg" viewBox="0 0 320 320" fill="none" role="img" aria-label="Jay & Yuri 야구 키체인 플레이스홀더 이미지">
+                <rect width="320" height="320" fill="#F2F7F6" />
+                <circle cx="160" cy="175" r="96" fill="#E2F1EE" />
+                <!-- 키링 고리 -->
+                <circle cx="160" cy="76" r="24" stroke="#1B2A4A" stroke-width="6" />
+                <rect x="152" y="98" width="16" height="22" rx="6" fill="#1B2A4A" />
+                <!-- 야구공 참 -->
+                <circle cx="128" cy="178" r="44" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="4" />
+                <path d="M104 148C116 164 116 192 104 208" stroke="#E63946" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="5 5" />
+                <path d="M152 148C140 164 140 192 152 208" stroke="#E63946" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="5 5" />
+                <!-- 곰돌이 아크릴 참 -->
+                <circle cx="198" cy="186" r="38" fill="#1B2A4A" />
+                <circle cx="174" cy="154" r="14" fill="#1B2A4A" />
+                <circle cx="222" cy="154" r="14" fill="#1B2A4A" />
+                <circle cx="198" cy="190" r="28" fill="#FFF7EE" />
+                <circle cx="188" cy="184" r="3.5" fill="#1B2A4A" />
+                <circle cx="208" cy="184" r="3.5" fill="#1B2A4A" />
+                <ellipse cx="198" cy="193" rx="6" ry="4" fill="#E63946" />
+                <!-- JnY 미니 스트랩 -->
+                <rect x="122" y="238" width="76" height="24" rx="12" fill="#2A9D8F" />
+                <text x="160" y="254" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">JnY CHARM</text>
+              </svg>
+            </a>
+
+            <div class="product-body">
+              <div class="product-tags">
+                <span class="product-tag tag-cheer">[응원 아이템]</span>
+              </div>
+              <h3 class="product-title">Jay &amp; Yuri 야구 키체인</h3>
+              <p class="product-desc">
+                가방이나 응원 배트에 톡! 언제 어디서나 내 팀과 함께하는 귀여운 데일리 포인트 아이템
+              </p>
+              <a
+                href="https://smartstore.naver.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-card"
+              >
+                스마트스토어에서 구매하기
+              </a>
+            </div>
+          </article>
+
+          <!-- 상품 2 -->
+          <article class="product-card">
+            <a
+              href="https://smartstore.naver.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="product-thumb thumb-ball"
+              aria-label="스페셜 기념 야구공 스마트스토어에서 보기"
+            >
+              <span class="thumb-badge badge-red">선물용</span>
+              <!-- 추후 실제 상품 사진으로 교체할 경우 아래 SVG 대신 <img src="이미지경로" alt="스페셜 기념 야구공" />를 넣어 주세요. -->
+              <svg class="placeholder-svg" viewBox="0 0 320 320" fill="none" role="img" aria-label="스페셜 기념 야구공 플레이스홀더 이미지">
+                <rect width="320" height="320" fill="#FDF4F5" />
+                <circle cx="160" cy="158" r="96" fill="#FCE5E7" />
+                <!-- 디스플레이 케이스 & 스탠드 -->
+                <rect x="84" y="218" width="152" height="22" rx="8" fill="#1B2A4A" />
+                <rect x="108" y="206" width="104" height="14" rx="5" fill="#2C406B" />
+                <!-- 기념 야구공 -->
+                <circle cx="160" cy="148" r="64" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="4" />
+                <path d="M124 98C144 126 144 170 124 198" stroke="#E63946" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 6" />
+                <path d="M196 98C176 126 176 170 196 198" stroke="#E63946" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 6" />
+                <!-- 골드 스탬프 -->
+                <text x="160" y="145" text-anchor="middle" fill="#1B2A4A" font-family="Montserrat, sans-serif" font-size="18" font-weight="900">JnY</text>
+                <text x="160" y="162" text-anchor="middle" fill="#2A9D8F" font-family="Montserrat, sans-serif" font-size="9" font-weight="800" letter-spacing="1.5">MEMORIAL</text>
+                <!-- 선물 리본 포인트 -->
+                <path d="M160 229L144 252L160 245L176 252L160 229Z" fill="#E63946" />
+                <circle cx="222" cy="96" r="10" fill="#E63946" opacity="0.2" />
+                <path d="M222 86V106M212 96H232" stroke="#E63946" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </a>
+
+            <div class="product-body">
+              <div class="product-tags">
+                <span class="product-tag tag-gift">[기념일 선물]</span>
+              </div>
+              <h3 class="product-title">스페셜 기념 야구공</h3>
+              <p class="product-desc">
+                생일, 직관 기념일, 승리의 순간을 영원히 간직할 수 있는 프리미엄 소장용 야구공
+              </p>
+              <a
+                href="https://smartstore.naver.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-card"
+              >
+                스마트스토어에서 구매하기
+              </a>
+            </div>
+          </article>
+
+          <!-- 상품 3 -->
+          <article class="product-card">
+            <a
+              href="https://smartstore.naver.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="product-thumb thumb-plush"
+              aria-label="베이스볼 시그니처 인형 스마트스토어에서 보기"
+            >
+              <span class="thumb-badge badge-navy">응원 · 선물</span>
+              <div class="plush-preview-stage">
+                <img
+                  src="item/%EB%84%A4%EC%9D%B4%EB%B9%84%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%98%20%EC%95%84%EC%9D%B4%EB%B3%B4%EB%A6%AC%20%EA%B3%B0-1.png"
+                  alt="Jay 베이스볼 시그니처 인형"
+                  class="plush-img plush-left"
+                />
+                <img
+                  src="item/%EB%B2%84%EA%B1%B4%EB%94%94%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%84%20%EC%9E%85%EC%9D%80%20%EC%B9%B4%EB%9D%BC%EB%A9%9C%20%EA%B3%B0-2.png"
+                  alt="Yuri 베이스볼 시그니처 인형"
+                  class="plush-img plush-right"
+                />
+              </div>
+            </a>
+
+            <div class="product-body">
+              <div class="product-tags">
+                <span class="product-tag tag-dual">[응원 &amp; 선물]</span>
+              </div>
+              <h3 class="product-title">베이스볼 시그니처 인형</h3>
+              <p class="product-desc">
+                직관 갈 때 필수 품목! 포근함과 귀여움으로 승리의 요정이 되어줄 마스코트 인형
+              </p>
+              <a
+                href="https://smartstore.naver.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-card"
+              >
+                스마트스토어에서 구매하기
+              </a>
+            </div>
+          </article>
+
+          <!-- 상품 4 -->
+          <article class="product-card">
+            <a
+              href="https://smartstore.naver.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="product-thumb thumb-edition"
+              aria-label="Jay &amp; Yuri 스페셜 에디션 굿즈 스마트스토어에서 보기"
+            >
+              <span class="thumb-badge badge-red">선물용</span>
+              <!-- 추후 실제 상품 사진으로 교체할 경우 아래 SVG 대신 <img src="이미지경로" alt="Jay &amp; Yuri 스페셜 에디션 굿즈" />를 넣어 주세요. -->
+              <svg class="placeholder-svg" viewBox="0 0 320 320" fill="none" role="img" aria-label="Jay &amp; Yuri 스페셜 에디션 굿즈 플레이스홀더 이미지">
+                <rect width="320" height="320" fill="#F3F5FA" />
+                <circle cx="160" cy="166" r="96" fill="#E6ECF5" />
+                <!-- 기프트 박스 본체 -->
+                <rect x="86" y="138" width="148" height="106" rx="14" fill="#1B2A4A" />
+                <rect x="78" y="114" width="164" height="34" rx="10" fill="#263B66" />
+                <!-- 세로/가로 리본 -->
+                <rect x="148" y="114" width="24" height="130" fill="#E63946" />
+                <rect x="86" y="176" width="148" height="18" fill="#E63946" opacity="0.92" />
+                <!-- 상단 리본 매듭 -->
+                <path d="M160 114C140 84 106 90 116 112C122 122 146 118 160 114Z" fill="#E63946" />
+                <path d="M160 114C180 84 214 90 204 112C198 122 174 118 160 114Z" fill="#E63946" />
+                <circle cx="160" cy="112" r="9" fill="#FF6B76" />
+                <!-- 미니 페넌트 깃발 -->
+                <path d="M214 78L254 92L214 106V78Z" fill="#2A9D8F" />
+                <line x1="214" y1="74" x2="214" y2="114" stroke="#1B2A4A" stroke-width="3.5" stroke-linecap="round" />
+                <!-- 라벨 카드 -->
+                <rect x="116" y="168" width="88" height="34" rx="8" fill="#FFFFFF" />
+                <text x="160" y="189" text-anchor="middle" fill="#1B2A4A" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" letter-spacing="0.8">SPECIAL BOX</text>
+              </svg>
+            </a>
+
+            <div class="product-body">
+              <div class="product-tags">
+                <span class="product-tag tag-special">[특별 기획]</span>
+              </div>
+              <h3 class="product-title">Jay &amp; Yuri 스페셜 에디션 굿즈</h3>
+              <p class="product-desc">
+                야구 팬들의 취향을 저격하는 참신하고 감각적인 아이디어 굿즈
+              </p>
+              <a
+                href="https://smartstore.naver.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-card"
+              >
+                스마트스토어에서 구매하기
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- 중간 스마트스토어 바로가기 버튼 1 -->
+        <div class="mid-store-cta">
+          <p class="mid-store-note">
+            더 다양한 야구 응원 용품과 신상품 혜택은 공식 스토어에서 바로 확인하실 수 있어요.
+          </p>
+          <a
+            href="https://smartstore.naver.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-lg"
+          >
+            스마트스토어 바로가기
+            <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 4. 브랜드 & 캐릭터 소개 섹션 ======================== -->
+    <section id="brand-story" class="section brand-story">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker kicker-green">BRAND STORY &amp; CHARACTERS</span>
+          <h2 class="section-title">야구를 사랑하는 당신을 위한 선물 가게</h2>
+          <p class="section-desc">
+            승리의 순간을 함께 외치는 응원 굿즈부터, 야구 팬의 생일과 기념일을 특별하게 만들어 줄
+            감각적인 선물까지! 밝고 씩씩한 응원단장 Jay와 다정하고 장난기 많은 친구 Yuri가
+            야구 팬들의 마음을 담아 기획했습니다.
+          </p>
+        </div>
+
+        <div class="character-grid">
+          <!-- 카드 1: Jay -->
+          <article class="character-card card-jay">
+            <div class="character-media media-jay">
+              <span class="character-number" aria-hidden="true">NO. 01</span>
+              <img
+                src="item/%EB%84%A4%EC%9D%B4%EB%B9%84%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%98%20%EC%95%84%EC%9D%B4%EB%B3%B4%EB%A6%AC%20%EA%B3%B0-1.png"
+                alt="밝고 씩씩한 응원단장 Jay 캐릭터"
+                class="character-img"
+              />
+            </div>
+            <div class="character-body">
+              <div class="character-tag-row">
+                <span class="char-role role-navy">CHEER LEADER</span>
+                <span class="char-en-name">JAY</span>
+              </div>
+              <h3 class="character-title">밝고 씩씩한 응원단장, Jay</h3>
+              <p class="character-desc">
+                언제 어디서나 넘치는 에너지로 구장의 열기를 이끌며 승리의 기운을 불어넣어 주는
+                든든한 리더예요.
+              </p>
+              <div class="character-chips">
+                <span class="chip">#넘치는에너지</span>
+                <span class="chip">#승리의기운</span>
+                <span class="chip">#든든한리더</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 카드 2: Yuri -->
+          <article class="character-card card-yuri">
+            <div class="character-media media-yuri">
+              <span class="character-number" aria-hidden="true">NO. 02</span>
+              <img
+                src="item/%EB%B2%84%EA%B1%B4%EB%94%94%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%84%20%EC%9E%85%EC%9D%80%20%EC%B9%B4%EB%9D%BC%EB%A9%9C%20%EA%B3%B0-2.png"
+                alt="다정하고 장난기 많은 친구 Yuri 캐릭터"
+                class="character-img"
+              />
+            </div>
+            <div class="character-body">
+              <div class="character-tag-row">
+                <span class="char-role role-red">MOOD MAKER</span>
+                <span class="char-en-name">YURI</span>
+              </div>
+              <h3 class="character-title">다정하고 장난기 많은 친구, Yuri</h3>
+              <p class="character-desc">
+                야구 팬들의 취향을 세심하게 챙기면서도, 톡톡 튀는 유쾌한 장난기로 일상에 기분 좋은
+                웃음을 선물해요.
+              </p>
+              <div class="character-chips">
+                <span class="chip">#세심한취향</span>
+                <span class="chip">#유쾌한장난기</span>
+                <span class="chip">#기분좋은선물</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 중간 스마트스토어 바로가기 배너 2 -->
+        <div class="mid-store-banner">
+          <div class="mid-banner-text">
+            <span class="mid-banner-badge">OFFICIAL GIFT STORE</span>
+            <h3>Jay &amp; Yuri가 준비한 야구 굿즈, 지금 바로 만나볼까요?</h3>
+            <p>응원 아이템부터 특별한 기념일 선물까지 네이버 스마트스토어에서 안전하게 주문할 수 있어요.</p>
+          </div>
+          <a
+            href="https://smartstore.naver.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-lg"
+          >
+            스마트스토어 바로가기
+            <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 5. 야구 스토리 (숏폼 영상 & 인스타그램) ======================== -->
+    <section id="baseball-story" class="section baseball-story">
+      <div class="container">
+        <div class="section-header story-header">
+          <span class="section-kicker kicker-navy">
+            <span class="live-dot" aria-hidden="true"></span>
+            SHORT-FORM STORY · 주 2회 연재
+          </span>
+          <h2 class="section-title">Jay &amp; Yuri의 좌충우돌 야구 이야기</h2>
+          <p class="section-desc">
+            두 캐릭터의 유쾌한 일상부터 야구장 핫뉴스, 열정 가득한 응원 에피소드까지!
+            매주 2회, 30초 이하의 짧고 신나는 영상으로 바로 보고 인스타그램에서도 함께해요.
+          </p>
+
+          <div class="story-meta-bar">
+            <span class="meta-pill">
+              <span class="meta-pill-icon" aria-hidden="true">🎬</span>
+              30초 이하 숏폼 영상
+            </span>
+            <span class="meta-pill">
+              <span class="meta-pill-icon" aria-hidden="true">📅</span>
+              주 2회 정기 업로드
+            </span>
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-instagram"
+            >
+              <svg class="icon-insta" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2" />
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
+              </svg>
+              인스타그램 바로가기
+            </a>
+          </div>
+        </div>
+
+        <!-- 순수 CSS 카테고리 필터 탭 -->
+        <div class="story-filter-wrap">
+          <input type="radio" name="story-tab" id="story-tab-all" class="story-tab-input tab-all" checked />
+          <input type="radio" name="story-tab" id="story-tab-daily" class="story-tab-input tab-daily" />
+          <input type="radio" name="story-tab" id="story-tab-news" class="story-tab-input tab-news" />
+          <input type="radio" name="story-tab" id="story-tab-cheer" class="story-tab-input tab-cheer" />
+
+          <div class="story-tabs" role="tablist" aria-label="야구 스토리 카테고리">
+            <label for="story-tab-all" class="story-tab-label">전체 보기</label>
+            <label for="story-tab-daily" class="story-tab-label">캐릭터 일상</label>
+            <label for="story-tab-news" class="story-tab-label">야구 뉴스</label>
+            <label for="story-tab-cheer" class="story-tab-label">응원 스토리</label>
+          </div>
+
+          <div class="reels-grid">
+            <!-- 에피소드 1 -->
+            <article class="reel-card" data-category="cheer">
+              <label for="reel-modal-1" class="reel-thumb-trigger" aria-label="EP.01 영상 바로 보기">
+                <div class="reel-poster poster-ep1">
+                  <img
+                    src="item/%EC%9E%AC%EC%9D%B4%EC%99%80%20%EC%9C%A0%EB%A6%AC%EC%9D%98%20%EC%95%BC%EA%B5%AC%20%EC%9D%91%EC%9B%90%EB%8B%A8.png"
+                    alt="9회말 투아웃 Jay의 역전 응원전 썸네일"
+                    class="reel-poster-cover"
+                  />
+                  <div class="reel-overlay">
+                    <span class="reel-cat-pill pill-cheer">응원 스토리</span>
+                    <span class="reel-duration">0:24</span>
+                  </div>
+                  <div class="reel-play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.5v13l11-6.5-11-6.5z" />
+                    </svg>
+                  </div>
+                  <span class="reel-ep-tag">EP. 01</span>
+                </div>
+              </label>
+
+              <div class="reel-body">
+                <h3 class="reel-title">9회말 투아웃! Jay의 심장 쫄깃 역전 응원전</h3>
+                <p class="reel-desc">
+                  끝날 때까지 끝난 게 아니다! 구장의 열기를 단번에 끌어올리는 응원단장 Jay의 폭풍 응원 구호
+                </p>
+                <div class="reel-actions">
+                  <label for="reel-modal-1" class="btn btn-reel-watch">
+                    ▶ 바로 보기
+                  </label>
+                  <a
+                    href="https://www.instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-reel-insta"
+                    aria-label="EP.01 인스타그램 릴스에서 보기"
+                  >
+                    인스타그램
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 에피소드 2 -->
+            <article class="reel-card" data-category="daily">
+              <label for="reel-modal-2" class="reel-thumb-trigger" aria-label="EP.02 영상 바로 보기">
+                <div class="reel-poster poster-ep2">
+                  <img
+                    src="item/%EB%B2%84%EA%B1%B4%EB%94%94%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%84%20%EC%9E%85%EC%9D%80%20%EC%B9%B4%EB%9D%BC%EB%A9%9C%20%EA%B3%B0-2.png"
+                    alt="직관 가방 싸다 벌어진 Yuri의 좌충우돌 소동 썸네일"
+                    class="reel-poster-character"
+                  />
+                  <div class="reel-overlay">
+                    <span class="reel-cat-pill pill-daily">캐릭터 일상</span>
+                    <span class="reel-duration">0:27</span>
+                  </div>
+                  <div class="reel-play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.5v13l11-6.5-11-6.5z" />
+                    </svg>
+                  </div>
+                  <span class="reel-ep-tag">EP. 02</span>
+                </div>
+              </label>
+
+              <div class="reel-body">
+                <h3 class="reel-title">직관 가방 싸다 벌어진 Yuri의 좌충우돌 소동</h3>
+                <p class="reel-desc">
+                  응원봉은 챙겼는데 글러브가 어디 갔지? 경기장 출발 10분 전 Yuri의 귀여운 허둥지둥 일상!
+                </p>
+                <div class="reel-actions">
+                  <label for="reel-modal-2" class="btn btn-reel-watch">
+                    ▶ 바로 보기
+                  </label>
+                  <a
+                    href="https://www.instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-reel-insta"
+                    aria-label="EP.02 인스타그램 릴스에서 보기"
+                  >
+                    인스타그램
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 에피소드 3 -->
+            <article class="reel-card" data-category="news">
+              <label for="reel-modal-3" class="reel-thumb-trigger" aria-label="EP.03 영상 바로 보기">
+                <div class="reel-poster poster-ep3">
+                  <img
+                    src="item/%EB%84%A4%EC%9D%B4%EB%B9%84%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%98%20%EC%95%84%EC%9D%B4%EB%B3%B4%EB%A6%AC%20%EA%B3%B0-1.png"
+                    alt="30초 순삭 이번 주 야구장 핫이슈 브리핑 썸네일"
+                    class="reel-poster-character"
+                  />
+                  <div class="reel-overlay">
+                    <span class="reel-cat-pill pill-news">야구 뉴스</span>
+                    <span class="reel-duration">0:29</span>
+                  </div>
+                  <div class="reel-play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.5v13l11-6.5-11-6.5z" />
+                    </svg>
+                  </div>
+                  <span class="reel-ep-tag">EP. 03</span>
+                </div>
+              </label>
+
+              <div class="reel-body">
+                <h3 class="reel-title">30초 순삭! 이번 주 야구장 핫이슈 브리핑</h3>
+                <p class="reel-desc">
+                  야구 입문자도 한눈에 쏙! Jay가 알기 쉽게 전해 주는 이번 주 화제의 야구 소식 모음
+                </p>
+                <div class="reel-actions">
+                  <label for="reel-modal-3" class="btn btn-reel-watch">
+                    ▶ 바로 보기
+                  </label>
+                  <a
+                    href="https://www.instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-reel-insta"
+                    aria-label="EP.03 인스타그램 릴스에서 보기"
+                  >
+                    인스타그램
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 에피소드 4 -->
+            <article class="reel-card" data-category="cheer">
+              <label for="reel-modal-4" class="reel-thumb-trigger" aria-label="EP.04 영상 바로 보기">
+                <div class="reel-poster poster-ep4">
+                  <img
+                    src="item/TOGETHER%20BEAR.jpg"
+                    alt="승리 요정 등극 Jay & Yuri 직관 루틴 공개 썸네일"
+                    class="reel-poster-cover"
+                  />
+                  <div class="reel-overlay">
+                    <span class="reel-cat-pill pill-cheer">응원 스토리</span>
+                    <span class="reel-duration">0:21</span>
+                  </div>
+                  <div class="reel-play-btn" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.5v13l11-6.5-11-6.5z" />
+                    </svg>
+                  </div>
+                  <span class="reel-ep-tag">EP. 04</span>
+                </div>
+              </label>
+
+              <div class="reel-body">
+                <h3 class="reel-title">승리 요정 등극! 구장 간식 &amp; 응원 루틴 공개</h3>
+                <p class="reel-desc">
+                  직관 승률 100%를 꿈꾸는 Jay와 Yuri의 소소한 행운 루틴과 응원 꿀팁을 살짝 공개해요!
+                </p>
+                <div class="reel-actions">
+                  <label for="reel-modal-4" class="btn btn-reel-watch">
+                    ▶ 바로 보기
+                  </label>
+                  <a
+                    href="https://www.instagram.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-reel-insta"
+                    aria-label="EP.04 인스타그램 릴스에서 보기"
+                  >
+                    인스타그램
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- 순수 CSS 바로 보기 영상 모달 1~4 -->
+        <input type="checkbox" id="reel-modal-1" class="reel-modal-toggle" />
+        <div class="reel-modal" role="dialog" aria-modal="true" aria-labelledby="reel-modal-title-1">
+          <label for="reel-modal-1" class="reel-modal-backdrop" aria-label="닫기"></label>
+          <div class="reel-modal-dialog">
+            <div class="reel-modal-head">
+              <span class="reel-cat-pill pill-cheer">EP.01 · 응원 스토리 (0:24)</span>
+              <label for="reel-modal-1" class="reel-modal-close" aria-label="모달 닫기">&times;</label>
+            </div>
+            <div class="reel-player-box">
+              <!-- 실제 mp4 영상 준비 시 아래 video 태그의 source 경로를 연결해 주세요 -->
+              <video
+                class="reel-video"
+                controls
+                playsinline
+                preload="none"
+                poster="item/%EC%9E%AC%EC%9D%B4%EC%99%80%20%EC%9C%A0%EB%A6%AC%EC%9D%98%20%EC%95%BC%EA%B5%AC%20%EC%9D%91%EC%9B%90%EB%8B%A8.png"
+              >
+                <source src="video/ep01.mp4" type="video/mp4" />
+                브라우저가 동영상 재생을 지원하지 않습니다.
+              </video>
+            </div>
+            <div class="reel-modal-foot">
+              <h3 id="reel-modal-title-1">9회말 투아웃! Jay의 심장 쫄깃 역전 응원전</h3>
+              <p>영상 파일(<code>video/ep01.mp4</code>)을 추가하면 이곳에서 바로 재생되며, 인스타그램에서도 감상할 수 있습니다.</p>
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-instagram btn-full"
+              >
+                인스타그램 릴스에서 보기
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <input type="checkbox" id="reel-modal-2" class="reel-modal-toggle" />
+        <div class="reel-modal" role="dialog" aria-modal="true" aria-labelledby="reel-modal-title-2">
+          <label for="reel-modal-2" class="reel-modal-backdrop" aria-label="닫기"></label>
+          <div class="reel-modal-dialog">
+            <div class="reel-modal-head">
+              <span class="reel-cat-pill pill-daily">EP.02 · 캐릭터 일상 (0:27)</span>
+              <label for="reel-modal-2" class="reel-modal-close" aria-label="모달 닫기">&times;</label>
+            </div>
+            <div class="reel-player-box">
+              <!-- 실제 mp4 영상 준비 시 video/ep02.mp4 경로에 파일을 넣어 주세요 -->
+              <video
+                class="reel-video"
+                controls
+                playsinline
+                preload="none"
+                poster="item/%EB%B2%84%EA%B1%B4%EB%94%94%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%84%20%EC%9E%85%EC%9D%80%20%EC%B9%B4%EB%9D%BC%EB%A9%9C%20%EA%B3%B0-2.png"
+              >
+                <source src="video/ep02.mp4" type="video/mp4" />
+                브라우저가 동영상 재생을 지원하지 않습니다.
+              </video>
+            </div>
+            <div class="reel-modal-foot">
+              <h3 id="reel-modal-title-2">직관 가방 싸다 벌어진 Yuri의 좌충우돌 소동</h3>
+              <p>영상 파일(<code>video/ep02.mp4</code>)을 추가하면 이곳에서 바로 재생되며, 인스타그램에서도 감상할 수 있습니다.</p>
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-instagram btn-full"
+              >
+                인스타그램 릴스에서 보기
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <input type="checkbox" id="reel-modal-3" class="reel-modal-toggle" />
+        <div class="reel-modal" role="dialog" aria-modal="true" aria-labelledby="reel-modal-title-3">
+          <label for="reel-modal-3" class="reel-modal-backdrop" aria-label="닫기"></label>
+          <div class="reel-modal-dialog">
+            <div class="reel-modal-head">
+              <span class="reel-cat-pill pill-news">EP.03 · 야구 뉴스 (0:29)</span>
+              <label for="reel-modal-3" class="reel-modal-close" aria-label="모달 닫기">&times;</label>
+            </div>
+            <div class="reel-player-box">
+              <!-- 실제 mp4 영상 준비 시 video/ep03.mp4 경로에 파일을 넣어 주세요 -->
+              <video
+                class="reel-video"
+                controls
+                playsinline
+                preload="none"
+                poster="item/%EB%84%A4%EC%9D%B4%EB%B9%84%20%EC%95%BC%EA%B5%AC%EB%B3%B5%EC%9D%98%20%EC%95%84%EC%9D%B4%EB%B3%B4%EB%A6%AC%20%EA%B3%B0-1.png"
+              >
+                <source src="video/ep03.mp4" type="video/mp4" />
+                브라우저가 동영상 재생을 지원하지 않습니다.
+              </video>
+            </div>
+            <div class="reel-modal-foot">
+              <h3 id="reel-modal-title-3">30초 순삭! 이번 주 야구장 핫이슈 브리핑</h3>
+              <p>영상 파일(<code>video/ep03.mp4</code>)을 추가하면 이곳에서 바로 재생되며, 인스타그램에서도 감상할 수 있습니다.</p>
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-instagram btn-full"
+              >
+                인스타그램 릴스에서 보기
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <input type="checkbox" id="reel-modal-4" class="reel-modal-toggle" />
+        <div class="reel-modal" role="dialog" aria-modal="true" aria-labelledby="reel-modal-title-4">
+          <label for="reel-modal-4" class="reel-modal-backdrop" aria-label="닫기"></label>
+          <div class="reel-modal-dialog">
+            <div class="reel-modal-head">
+              <span class="reel-cat-pill pill-cheer">EP.04 · 응원 스토리 (0:21)</span>
+              <label for="reel-modal-4" class="reel-modal-close" aria-label="모달 닫기">&times;</label>
+            </div>
+            <div class="reel-player-box">
+              <!-- 실제 mp4 영상 준비 시 video/ep04.mp4 경로에 파일을 넣어 주세요 -->
+              <video
+                class="reel-video"
+                controls
+                playsinline
+                preload="none"
+                poster="item/TOGETHER%20BEAR.jpg"
+              >
+                <source src="video/ep04.mp4" type="video/mp4" />
+                브라우저가 동영상 재생을 지원하지 않습니다.
+              </video>
+            </div>
+            <div class="reel-modal-foot">
+              <h3 id="reel-modal-title-4">승리 요정 등극! 구장 간식 &amp; 응원 루틴 공개</h3>
+              <p>영상 파일(<code>video/ep04.mp4</code>)을 추가하면 이곳에서 바로 재생되며, 인스타그램에서도 감상할 수 있습니다.</p>
+              <a
+                href="https://www.instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-instagram btn-full"
+              >
+                인스타그램 릴스에서 보기
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== 6. 하단 구매 유도 배너 (CTA) ======================== -->
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <div class="cta-decor" aria-hidden="true">
+        <svg class="cta-arc-left" viewBox="0 0 300 300" fill="none">
+          <circle cx="50" cy="150" r="130" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="7 9" opacity="0.14" />
+        </svg>
+        <svg class="cta-arc-right" viewBox="0 0 300 300" fill="none">
+          <circle cx="250" cy="150" r="130" stroke="#2A9D8F" stroke-width="2" stroke-dasharray="7 9" opacity="0.32" />
+        </svg>
+      </div>
+
+      <div class="container cta-inner">
+        <span class="cta-kicker">OFFICIAL NAVER SMARTSTORE</span>
+        <h2 id="cta-heading" class="cta-title">
+          소중한 야구 팬에게 특별한 하루를 선물하세요
+        </h2>
+        <p class="cta-subtitle">
+          JnY의 모든 굿즈는 공식 네이버 스마트스토어에서 안전하고 빠르게 만나보실 수 있습니다.
+        </p>
+        <a
+          href="https://smartstore.naver.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-cta-red btn-lg"
+        >
+          JnY 스마트스토어 바로가기
+          <svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== 7. 푸터 ======================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <a href="#top" class="footer-logo" aria-label="JnY 상단으로 이동">
+          <img src="logo/JNY%20LOGO.png" alt="JnY 로고" class="footer-logo-img" />
+        </a>
+        <p class="footer-brand-name">JnY (Jay &amp; Yuri)</p>
+        <p class="footer-notice">
+          상품 구매, 배송, 교환/반품 및 단체·기념일 선물 문의는 공식 네이버 스마트스토어
+          톡톡 상담 및 고객센터를 통해 빠르고 친절하게 안내해 드립니다.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-heading">바로가기</h3>
+        <ul class="footer-links">
+          <li><a href="#signature-goods">굿즈 컬렉션</a></li>
+          <li><a href="#brand-story">브랜드 소개</a></li>
+          <li><a href="#baseball-story">야구 스토리</a></li>
+          <li>
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              공식 인스타그램
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://smartstore.naver.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              네이버 스마트스토어
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; 2026 JnY. All Rights Reserved.</p>
+      <p class="footer-sub-note">Baseball Cheering Goods &amp; Special Gift Store</p>
+    </div>
+  </footer>
+</body>
+</html>
